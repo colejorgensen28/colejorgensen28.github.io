@@ -38,7 +38,7 @@ export default function Home() {
       </section>
 
       <section id="work" className="work wrap" aria-labelledby="work-title">
-        <div className="section-heading"><h2 id="work-title">Projects</h2><span>06 / SELECTED WORK</span></div>
+        <div className="section-heading"><h2 id="work-title">Projects</h2><span>07 / SELECTED WORK</span></div>
         <p className="gallery-intro">Choose a cover to explore the story, evidence, and tools behind each project.</p>
         <div className="project-gallery">
           <ProjectDisclosure id="resilience-atlas" number="01" category="GIS / COMMUNITY RESILIENCE" title="East Tennessee Resilience Atlas"
@@ -139,6 +139,20 @@ export default function Home() {
                 <a href="/helene/helene-landscape-presentation.pptx" aria-label="Download Cole Jorgensen’s Hurricane Helene landscape presentation"><img src="/helene/presentation-cover.png" alt="Presentation cover: Landscape change around Hurricane Helene. Ground height and vegetation near Asheville, North Carolina. Cole Jorgensen." width={1280} height={720} loading="lazy" /></a>
                 <figcaption>My presentation compares 2017 and 2025 lidar elevation models with Sentinel-2 imagery from September 22 and October 12, 2024. Data and imagery credits appear in the slides and speaker notes.</figcaption>
               </figure>
+            </div>
+          </ProjectDisclosure>
+          <ProjectDisclosure id="helene-ocean" number="07" category="GEOG 415 / QUANTITATIVE METHODS" title="Hurricane Helene over water"
+            description="Our group followed Helene for 60 hours to see how ocean temperature, wind shear, and humidity varied as its winds rose from 40 to 120 knots."
+            cover="/helene-ocean/storm-track.png" coverAlt="Map of the eleven overwater positions sampled along Helene’s September 2024 track."
+            tags={['RStudio', 'Climate data', 'Spatial analysis']}>
+            <div className="prototype-overview">
+              <h4>What changed before Helene’s winds picked up?</h4>
+              <p>We compared conditions at 11 storm locations with the same places and dates from 1991 through 2020. The sea surface averaged 1.03°C warmer, and the air in the middle atmosphere averaged 34.33 percentage points more humid. Wind shear, the change in wind speed and direction with height, averaged 7.30 meters per second weaker.</p>
+              <p>Of the three measurements, weaker shear had the closest relationship with larger wind gains over the next six hours. Those ten intervals follow a single storm, so they tell us when Helene strengthened without isolating what caused it.</p>
+              <div className="evidence-links">
+                <a className="primary-link" href="/helene-ocean/paper.pdf">Read the research paper (PDF)</a>
+                <a className="primary-link" href="/helene-ocean/slides.pdf">View the presentation (PDF)</a>
+              </div>
             </div>
           </ProjectDisclosure>
         </div>
