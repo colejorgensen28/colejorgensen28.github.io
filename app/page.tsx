@@ -38,7 +38,7 @@ export default function Home() {
       </section>
 
       <section id="work" className="work wrap" aria-labelledby="work-title">
-        <div className="section-heading"><h2 id="work-title">Projects</h2><span>05 / SELECTED WORK</span></div>
+        <div className="section-heading"><h2 id="work-title">Projects</h2><span>06 / SELECTED WORK</span></div>
         <p className="gallery-intro">Choose a cover to explore the story, evidence, and tools behind each project.</p>
         <div className="project-gallery">
           <ProjectDisclosure id="resilience-atlas" number="01" category="GIS / COMMUNITY RESILIENCE" title="East Tennessee Resilience Atlas"
@@ -115,11 +115,13 @@ export default function Home() {
             tags={['Python', 'Streamlit', 'GIS', 'Application development']}>
             <div className="prototype-overview"><h4>The job search, with location in focus</h4><p>JobFinder is a Python and Streamlit prototype for exploring jobs on a map, narrowing results with filters, and comparing opportunities with commute and job-fit information. The updated map requests a driving road route when a job is selected. Google Maps views let users choose a saved starting location and explore driving, transit, walking, or bicycling directions when the Maps Embed integration is configured.</p><p><strong>Skills demonstrated:</strong> Python application development, location-based information design, and turning search criteria into an interactive workflow.</p><a className="primary-link" href={demo} target="_blank" rel="noreferrer">Open JobFinder demo <ArrowUpRight size={19} /></a><p className="project-note">Updated November 17, 2026. Prototype with demonstration data. Road routes are estimates, not live-traffic guarantees; a labeled straight-line estimate is shown if routing is unavailable. Opens on Streamlit; the demo may need to wake after inactivity.</p><h4>Evidence</h4><p>The cover screenshot records an earlier version of the map interface with sample job locations; open the demo to explore the updated routing controls. The screenshot is stored on my personal portfolio so it remains viewable when the demo is asleep. Application by Cole Jorgensen; map attribution appears in the screenshot and includes CARTO and OpenStreetMap contributors.</p><p><a className="text-link" href="/images/jobfinder-cover.jpg" target="_blank" rel="noreferrer">View full screenshot <ArrowUpRight size={17} /></a></p></div>
           </ProjectDisclosure>
-          <ProjectDisclosure id="helene" number="06" category="REMOTE SENSING / NATURAL HAZARDS" title="Hurricane Helene along western North Carolina’s rivers and roads"
-            description="At Gashes Creek Road near Asheville, a reported closure lay 120 meters from a riverbank where both ground height and vegetation had changed. How often did those patterns coincide?"
+          <ProjectDisclosure id="helene" number="06" category="GEOG 413 / REMOTE SENSING" title="Hurricane Helene: Remote Sensing Analysis and Presentation"
+            description="A GEOG 413 project combining an illustrated study of landscape change in western North Carolina with a presentation of my elevation and vegetation analysis."
             cover="/helene/asheville-sites.png" coverAlt="Map of the 404 study locations around Asheville and Black Mountain, colored by the share of each circle where both changes appeared."
             tags={['Satellite imagery', 'Elevation models', 'Python', 'Google Earth Engine']}>
             <div className="prototype-overview">
+              <p className="project-lead">One GEOG 413 project, from remote sensing analysis to presentation.</p>
+              <p>Our group investigated landscape change around Hurricane Helene in western North Carolina. My contribution focused on comparing elevation and vegetation change near Asheville. The illustrated study brings that work together with the group’s river, flood, and transportation analyses; my accompanying 15-slide presentation explains the landscape methods, findings, and limits.</p>
               <h4>A closer look at Gashes Creek Road</h4>
               <p>For the landscape portion of this group study, I compared ground surveys from 2017 and 2025 with satellite images taken before and after Helene in September 2024. We drew a 200-meter circle around each of 404 locations so that we could compare riverbanks, slopes, and road crossings at the same scale.</p>
               <figure><a href="/helene/gashes-creek.png"><img src="/helene/gashes-creek.png" loading="lazy" style={{width:'100%',height:'auto'}} alt="Three maps of the same Gashes Creek Road site showing ground-height differences, changes in vegetation greenness, and where the two overlap." /></a>
@@ -127,7 +129,16 @@ export default function Home() {
               <h4>What the other records tell us</h4>
               <p>Across the combined study area, both changes appeared on 24.98 hectares. Requiring a height difference greater than two meters instead of one reduced that area to 3.09 hectares. The ground surveys span eight years, so several years of erosion, construction, or other changes could contribute to what we see.</p>
               <p>Our group also mapped vegetation along the Broad River, compared satellite views of open water with high-water marks left by the flood, and examined 120 road incident records. Timing mattered. At Asheville, the French Broad River gauge recorded its provisional crest on September 27, a day before the post-storm satellite comparison began. A road closure could therefore sit beside a riverbank that appeared dry in the later image.</p>
-              <a className="primary-link" href="/helene/helene-study.pdf">Read the illustrated study (PDF) <ArrowUpRight size={19} /></a>
+              <h4>Analysis and presentation</h4>
+              <p>Read the integrated study for the site comparisons and group findings, or download the presentation for a step-by-step explanation of my broader landscape analysis. The presentation reports results across the shared elevation and satellite footprint; the site figures above describe the 404 study locations.</p>
+              <div className="evidence-links">
+                <a className="primary-link" href="/helene/helene-study.pdf">Read the illustrated study (PDF)</a>
+                <a className="primary-link" href="/helene/helene-landscape-presentation.pptx" download>Download the presentation (PowerPoint · 15 slides · 15.4 MB)</a>
+              </div>
+              <figure className="terrain-evidence">
+                <a href="/helene/helene-landscape-presentation.pptx" aria-label="Download Cole Jorgensen’s Hurricane Helene landscape presentation"><img src="/helene/presentation-cover.png" alt="Presentation cover: Landscape change around Hurricane Helene. Ground height and vegetation near Asheville, North Carolina. Cole Jorgensen." width={1280} height={720} loading="lazy" /></a>
+                <figcaption>My presentation compares 2017 and 2025 lidar elevation models with Sentinel-2 imagery from September 22 and October 12, 2024. Data and imagery credits appear in the slides and speaker notes.</figcaption>
+              </figure>
             </div>
           </ProjectDisclosure>
         </div>
