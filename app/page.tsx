@@ -38,7 +38,7 @@ export default function Home() {
       </section>
 
       <section id="work" className="work wrap" aria-labelledby="work-title">
-        <div className="section-heading"><h2 id="work-title">Projects</h2><span>07 / SELECTED WORK</span></div>
+        <div className="section-heading"><h2 id="work-title">Projects</h2><span>08 / SELECTED WORK</span></div>
         <p className="gallery-intro">Choose a cover to explore the story, evidence, and tools behind each project.</p>
         <div className="project-gallery">
           <ProjectDisclosure id="resilience-atlas" number="01" category="GIS / COMMUNITY RESILIENCE" title="East Tennessee Resilience Atlas"
@@ -153,6 +153,16 @@ export default function Home() {
                 <a className="primary-link" href="/helene-ocean/paper.pdf">Read the research paper (PDF)</a>
                 <a className="primary-link" href="/helene-ocean/slides.pdf">View the presentation (PDF)</a>
               </div>
+            </div>
+          </ProjectDisclosure>
+          <ProjectDisclosure id="nearcast" number="08" category="WEB GIS / EVENT PLANNING" title="Nearcast"
+            description="Find East Tennessee events by county, distance, or a boundary you draw. Compare dates to see when nearby events overlap."
+            cover="/images/nearcast.png" coverAlt="Nearcast map of downtown Knoxville and the UT campus beside November event listings."
+            tags={['JavaScript', 'Leaflet', 'Spatial analysis', 'Event planning']}>
+            <div className="prototype-overview"><h4>Which days have the most events nearby?</h4>
+              <p><a className="text-link" href="https://nearcast-demo.colejorgensen28.chatgpt.site/" target="_blank" rel="noreferrer">Try the interactive demo <ArrowUpRight size={17} /></a></p>
+              <p>I built Nearcast to help residents discover events and businesses review nearby schedules. Start with downtown Knoxville and the University of Tennessee in November 2026. Set a radius around a storefront, then open Business insights to compare days.</p>
+              <p>The demo uses fixed public calendar snapshots. All 33 East Tennessee counties are searchable, but coverage varies. Event counts do not predict attendance or customer traffic. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</p>
             </div>
           </ProjectDisclosure>
         </div>
